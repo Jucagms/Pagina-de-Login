@@ -1,2 +1,1 @@
-# Pagina-de-Login
-Pagina de login feito por Aquylles e Maria Eduarda
+Tabalho feito por Maria Eduarda e Aquylles, tela de login com tema de animais
